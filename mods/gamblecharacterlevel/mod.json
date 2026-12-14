@@ -1,0 +1,12 @@
+{
+  "id": "gamblecharacterlevel",
+  "name": "Gamble Prices by Character Level",
+  "description": "Gold gambling (Faustus and the other gamble vendors) is priced by the current character's level, not raised toward the level of the account's highest character in that league.",
+  "author": "Pyrolyzed",
+  "version": "1.0.0",
+  "compatibleClientVersions": ["0.8.0-main.202612131827"],
+  "kind": "feature",
+  "depends": ["Game"],
+  "leagues": "all",
+  "enabled": true
+}
