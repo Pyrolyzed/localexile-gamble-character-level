@@ -11,3 +11,7 @@ A server script mod (no core patch, no client half). It reprices the gamble wind
 ## Install
 
 `.\build.ps1`, then Waypoint → Install from folder → `out\gamblecharacterlevel`.
+
+## License
+
+Public domain, under the [Unlicense](LICENSE).
